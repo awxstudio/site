@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atelier Maker Simulator, le jeu d'atelier d'impression 3D</title>
+<meta name="description" content="Ouvrez votre atelier d'impression 3D : acceptez les commandes, lancez les machines, gérez les ratés et les clients. Démo gratuite pour Windows.">
+<meta property="og:title" content="Atelier Maker Simulator">
+<meta property="og:description" content="Ouvrez votre atelier d'impression 3D. Démo gratuite pour Windows.">
+<meta property="og:image" content="https://awxstudio.fr/images/partage.jpg">
+<meta property="og:url" content="https://awxstudio.fr/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="images/icone-64.png">
+<link rel="apple-touch-icon" href="images/icone-180.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute">
+  <symbol id="bobine" viewBox="-50 -50 100 100">
+    <circle r="48" fill="#0b0e13"/>
+    <circle r="36" fill="none" stroke="currentColor" stroke-width="15"/>
+    <g stroke="#0b0e13" stroke-width="7">
+      <path d="M0-46V46M-39.8-23 39.8 23M-39.8 23 39.8-23"/>
+    </g>
+    <circle r="19" fill="#0b0e13"/><circle r="9" fill="currentColor"/>
+  </symbol>
+</svg>
+
+<header class="hero">
+  <picture>
+    <source media="(max-width: 760px)" srcset="images/atelier-mobile.jpg">
+    <img class="hero-img" src="images/atelier.jpg" alt="L'établi de l'atelier : trois imprimantes 3D, un graveur laser et une découpeuse, avec des bobines de filament de toutes les couleurs.">
+  </picture>
+  <div class="hero-txt">
+    <p class="studio">AWX Studio</p>
+    <h1>Atelier <em>Maker</em> Simulator</h1>
+    <p class="accroche">Ouvrez votre atelier d'impression 3D. Les clients passent commande, vos machines font le reste. Enfin, presque toujours.</p>
+    <p class="actions">
+      <a class="bouton" data-lien="demo" data-attente="Démo bientôt disponible">Télécharger la démo</a>
+      <a class="bouton clair" data-lien="discord" data-attente="Discord bientôt ouvert">Rejoindre le Discord</a>
+    </p>
+  </div>
+</header>
+
+<main>
+  <section class="bloc" aria-labelledby="t-jour">
+    <h2 id="t-jour">Une journée à l'atelier</h2>
+    <ol class="journee">
+      <li><b>7 h</b><div><h3>Un œil sur la météo</h3><p>S'il pleut, l'air devient humide et le filament aussi. Mieux vaut sécher vos bobines avant de lancer une longue impression.</p></div></li>
+      <li><b>9 h</b><div><h3>On retourne le panneau</h3><p>La boutique est ouverte. Les premiers clients poussent la porte, d'autres commandent à distance. À vous d'accepter ou de refuser.</p></div></li>
+      <li><b>11 h</b><div><h3>Ça imprime</h3><p>Choisissez la bonne bobine et lancez la machine. La pièce monte couche après couche, sous vos yeux.</p></div></li>
+      <li><b>15 h</b><div><h3>Spaghetti&nbsp;!</h3><p>Une alarme sonne : l'impression a raté. On nettoie le plateau, on jette, on recommence. Le client, lui, attend toujours pour ce soir.</p></div></li>
+      <li><b>17 h</b><div><h3>Le transporteur klaxonne</h3><p>Les colis emballés à temps partent avec lui. Les autres attendront demain, et les avis s'en souviendront.</p></div></li>
+      <li><b>22 h</b><div><h3>On fait les comptes</h3><p>Ventes, électricité, filament, courses. Ce qui reste servira à acheter la prochaine machine.</p></div></li>
+    </ol>
+  </section>
+
+  <section class="bloc captures" aria-labelledby="t-img">
+    <h2 id="t-img">En images</h2>
+    <div class="galerie">
+      <div class="rang">
+        <figure style="flex:1.855"><img src="captures/atelier.webp" width="2000" height="1078" alt="La façade de l'atelier sur la rue, avec son enseigne orange" loading="lazy"><figcaption>Votre atelier, son enseigne est à votre nom</figcaption></figure>
+        <figure style="flex:0.875"><img src="captures/client.webp" width="1201" height="1373" alt="Une cliente au comptoir commande un engrenage en PLA noir" loading="lazy"><figcaption>Une cliente au comptoir</figcaption></figure>
+      </div>
+      <div class="rang">
+        <figure style="flex:1.459"><img src="captures/rue.webp" width="2000" height="1371" alt="La rue du quartier, bordée de maisons et d'arbres" loading="lazy"><figcaption>Le quartier</figcaption></figure>
+        <figure style="flex:1.012"><img src="captures/impression.png" width="813" height="803" alt="Une imprimante compacte fabrique un engrenage blanc" loading="lazy"><figcaption>Une impression en cours</figcaption></figure>
+        <figure style="flex:0.689"><img src="captures/borne.png" width="743" height="1079" alt="La borne d'arcade de l'atelier" loading="lazy"><figcaption>La borne d'arcade</figcaption></figure>
+      </div>
+      <div class="rang">
+        <figure style="flex:1.732"><img src="captures/pc.webp" width="2000" height="1155" alt="Le catalogue du fournisseur sur l'ordinateur de l'atelier" loading="lazy"><figcaption>Le PC : commandes, fournisseur, banque</figcaption></figure>
+        <figure style="flex:0.919"><img src="captures/jeu.png" width="1171" height="1274" alt="Turbo Briques, un casse-briques jouable sur la borne" loading="lazy"><figcaption>Turbo Briques, à jouer entre deux clients</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="bloc progression" aria-labelledby="t-niv">
+    <div class="titre"><h2 id="t-niv">D'une petite imprimante à un vrai atelier</h2>
+    <p class="intro">Vous commencez avec un établi vide et 1&nbsp;500&nbsp;€. Le reste se gagne.</p></div>
+    <ol class="niveaux">
+      <li style="color:#f3f1ec"><svg><use href="#bobine"/></svg><div><h3>Niveau 1</h3><p>Une imprimante compacte, du filament blanc et noir, vos premiers clients.</p></div></li>
+      <li style="color:#e2402f"><svg><use href="#bobine"/></svg><div><h3>Niveau 2</h3><p>De nouvelles couleurs et des commandes de plusieurs pièces à regrouper.</p></div></li>
+      <li style="color:#f0bd36"><svg><use href="#bobine"/></svg><div><h3>Niveau 3</h3><p>L'humidité entre en jeu, les colis partent par transporteur et le téléphone sonne.</p></div></li>
+      <li class="fin-demo"><span>La démo s'arrête ici</span></li>
+      <li style="color:#3fa45b"><svg><use href="#bobine"/></svg><div><h3>Niveau 4</h3><p>Le PETG, plus solide. Et un client qui vous confie une drôle de clé…</p></div></li>
+      <li style="color:#22b3b5"><svg><use href="#bobine"/></svg><div><h3>Niveau 5</h3><p>Le tranchage : imprimer vite ou imprimer beau, il faut choisir. Et une machine plus rapide.</p></div></li>
+      <li style="color:#f2742b"><svg><use href="#bobine"/></svg><div><h3>Niveau 6</h3><p>L'impression en quatre couleurs et les panneaux solaires sur le toit.</p></div></li>
+      <li class="suite"><svg><use href="#bobine"/></svg><div><h3>Et ensuite</h3><p>Le jeu est en plein développement. La gravure et la découpe laser sont déjà sur l'établi.</p></div></li>
+    </ol>
+  </section>
+</main>
+
+<section class="demo" aria-labelledby="t-demo">
+  <div>
+    <h2 id="t-demo">Essayez la démo</h2>
+    <p>Gratuite, sans inscription. Elle dure jusqu'au niveau 3, ou sept jours de jeu. Une borne d'arcade vous attend déjà dans l'atelier.</p>
+    <p class="actions"><a class="bouton sombre" data-lien="demo" data-attente="Démo bientôt disponible">Télécharger la démo</a></p>
+    <p class="fiche">Windows&nbsp;64 bits, environ 450&nbsp;Mo, en français. Clavier et souris.</p>
+  </div>
+  <div class="questions">
+    <details><summary>Comment l'installer&nbsp;?</summary><p>Décompressez le dossier, puis double-cliquez sur «&nbsp;Atelier Maker Simulator Demo&nbsp;». Il n'y a rien à installer.</p></details>
+    <details><summary>Windows affiche un avertissement, c'est normal&nbsp;?</summary><p>Oui. Windows prévient quand un jeu vient d'un petit studio qui n'a pas acheté de signature. Cliquez sur «&nbsp;Informations complémentaires&nbsp;», puis «&nbsp;Exécuter quand même&nbsp;», seulement si vous l'avez téléchargé depuis cette page.</p></details>
+    <details><summary>Le jeu rame, que faire&nbsp;?</summary><p>Dans les paramètres, passez la qualité graphique sur «&nbsp;Moyenne&nbsp;» ou «&nbsp;Faible&nbsp;».</p></details>
+    <details><summary>Quand sort le jeu complet&nbsp;?</summary><p>Il n'y a pas encore de date. Les nouvelles seront annoncées sur le Discord, et vos retours comptent vraiment.</p></details>
+  </div>
+</section>
+
+<footer>
+  <p><b>AWX Studio</b>, studio de jeu indépendant français</p>
+  <p><a href="mentions-legales.html">Mentions légales</a></p>
+</footer>
+<script src="liens.js"></script>
+</body>
+</html>
